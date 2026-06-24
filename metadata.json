@@ -1,0 +1,6 @@
+{
+  "name": "VAULT",
+  "description": "Restricted access member portal and exclusive archives, styled in a Luxury Brutalist aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
